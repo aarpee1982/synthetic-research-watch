@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-18T10:56:26+00:00",
+  "generated_at": "2026-12-19T10:27:47+00:00",
   "topic": "generative engine optimization and AI search visibility",
   "sites": {
     "Google Search Central": {
       "name": "Google Search Central",
       "category": "official-search-platform",
       "homepage": "https://developers.google.com/search",
-      "checked_at": "2026-12-18T10:55:53+00:00",
+      "checked_at": "2026-12-19T10:27:19+00:00",
       "seed_urls": [
         "https://developers.google.com/search",
         "https://developers.google.com/search/blog",
@@ -93,7 +93,7 @@
       "name": "Google AI Blog",
       "category": "official-ai-platform",
       "homepage": "https://blog.google/technology/ai",
-      "checked_at": "2026-12-18T10:55:55+00:00",
+      "checked_at": "2026-12-19T10:27:22+00:00",
       "seed_urls": [
         "https://blog.google/technology/ai",
         "https://blog.google/products/search"
@@ -109,7 +109,7 @@
           "summary": "Explore the cutting-edge work Google is doing in AI and machine learning.",
           "signal_hash": "b21938a3e9d0918214ca5b0bf674d73b0bdc4c1c6747f7d40142829308bcdd4f",
           "text_hash": "0697690653e39993a81918ecb7465b8e8f19aaca56f46ec68f2da2b6bbeee949",
-          "fetched_at": "2026-12-18T10:55:53+00:00",
+          "fetched_at": "2026-12-19T10:27:20+00:00",
           "status_code": 200,
           "relevance_score": 2,
           "relevance_reason": "Matched GEO keywords: Google AI",
@@ -198,7 +198,7 @@
       "name": "OpenAI News",
       "category": "official-answer-engine",
       "homepage": "https://openai.com/news/rss.xml",
-      "checked_at": "2026-12-18T10:55:57+00:00",
+      "checked_at": "2026-12-19T10:27:23+00:00",
       "seed_urls": [
         "https://openai.com/news/rss.xml"
       ],
@@ -213,7 +213,7 @@
           "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
           "signal_hash": "495edb7c68eee20580541fe8294b649500c1cb5204e61adaf505d354b505f46d",
           "text_hash": "bfabea13b6eba2aad71c073ab6f4ae0e1e8f140b1705981157397a712fbbbdf1",
-          "fetched_at": "2026-12-18T10:55:56+00:00",
+          "fetched_at": "2026-12-19T10:27:23+00:00",
           "status_code": 200,
           "relevance_score": 2,
           "relevance_reason": "Matched GEO keywords: AI Mode",
@@ -222,28 +222,9 @@
           ],
           "ai_relevance_checked": false,
           "ai_relevant": null
-        },
-        "https://openai.com/business/customer-stories/leave-a-nest": {
-          "url": "https://openai.com/business/customer-stories/leave-a-nest",
-          "page_type": "general",
-          "title": "How Leave a Nest\u2019s CIO caught an outdated slide with his dot | OpenAI",
-          "description": "The day before a seminar, George Yoshida\u2019s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
-          "headline": "How Leave a Nest\u2019s CIO caught an outdated slide with his dot",
-          "summary": "The day before a seminar, George Yoshida\u2019s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
-          "signal_hash": "30911e9595d75df5df73af65211e78ebfe002a00b367189834f22e3c59a52a0d",
-          "text_hash": "a3c502fc4dc66bf0a7ab54e45e7d4140d8817fcfb3effe2c1948e1d9916f936e",
-          "fetched_at": "2026-12-18T10:55:56+00:00",
-          "status_code": 200,
-          "relevance_score": 2,
-          "relevance_reason": "Matched GEO keywords: GEO",
-          "matched_keywords": [
-            "GEO"
-          ],
-          "ai_relevance_checked": false,
-          "ai_relevant": null
         }
       },
-      "skipped_non_geo": 7,
+      "skipped_non_geo": 8,
       "errors": [],
       "fetch_log": [
         {
@@ -259,7 +240,21 @@
           "reason": "Skipped: no GEO keyword match."
         },
         {
+          "url": "https://openai.com/index/human-oversight-of-ai-research",
+          "status_code": 200,
+          "error": null,
+          "kept": false,
+          "reason": "Skipped: no GEO keyword match."
+        },
+        {
           "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+          "status_code": 200,
+          "error": null,
+          "kept": false,
+          "reason": "Skipped: no GEO keyword match."
+        },
+        {
+          "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
           "status_code": 200,
           "error": null,
           "kept": false,
@@ -274,19 +269,6 @@
         },
         {
           "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-          "status_code": 200,
-          "error": null,
-          "kept": true
-        },
-        {
-          "url": "https://openai.com/business/customer-stories/intuit",
-          "status_code": 200,
-          "error": null,
-          "kept": false,
-          "reason": "Skipped: no GEO keyword match."
-        },
-        {
-          "url": "https://openai.com/business/customer-stories/leave-a-nest",
           "status_code": 200,
           "error": null,
           "kept": true
@@ -318,7 +300,7 @@
       "name": "Anthropic News",
       "category": "official-ai-platform",
       "homepage": "https://www.anthropic.com/news",
-      "checked_at": "2026-12-18T10:55:58+00:00",
+      "checked_at": "2026-12-19T10:27:24+00:00",
       "seed_urls": [
         "https://www.anthropic.com/news"
       ],
@@ -377,13 +359,6 @@
           "reason": "Skipped: no GEO keyword match."
         },
         {
-          "url": "https://www.anthropic.com/news/christopher-stubbs-joins-long-term-benefit-trust",
-          "status_code": 200,
-          "error": null,
-          "kept": false,
-          "reason": "Skipped: no GEO keyword match."
-        },
-        {
           "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
           "status_code": 200,
           "error": null,
@@ -396,6 +371,13 @@
           "error": null,
           "kept": false,
           "reason": "Skipped: no GEO keyword match."
+        },
+        {
+          "url": "https://www.anthropic.com/news/expanding-partnership-gsa",
+          "status_code": 200,
+          "error": null,
+          "kept": false,
+          "reason": "Skipped: no GEO keyword match."
         }
       ]
     },
@@ -403,7 +385,7 @@
       "name": "Microsoft Bing Blogs",
       "category": "official-search-platform",
       "homepage": "https://blogs.bing.com/search",
-      "checked_at": "2026-12-18T10:56:03+00:00",
+      "checked_at": "2026-12-19T10:27:29+00:00",
       "seed_urls": [
         "https://blogs.bing.com/search",
         "https://blogs.bing.com/search-quality-insights"
@@ -487,7 +469,7 @@
       "name": "Search Engine Journal",
       "category": "search-industry",
       "homepage": "https://www.searchenginejournal.com/",
-      "checked_at": "2026-12-18T10:56:12+00:00",
+      "checked_at": "2026-12-19T10:27:34+00:00",
       "seed_urls": [
         "https://www.searchenginejournal.com/",
         "https://www.searchenginejournal.com/category/generative-ai",
@@ -503,8 +485,8 @@
           "headline": "The AI Search & SEO News That Matters",
           "summary": "Search Engine Journal is the last independent voice in search, sharing the latest AI search, SEO, GEO & AEO news that impact marketing strategy and business growth.",
           "signal_hash": "9a714a8d06ac7a7ccb7598528894359c2c279ad022589ca66e57af6abd07bef6",
-          "text_hash": "959f60247ec402aae8ed08177c3f03c26c7af24f4c4430ab88def83535a187f9",
-          "fetched_at": "2026-12-18T10:56:03+00:00",
+          "text_hash": "fd75294b2717455f4f43b801be05380bb1e0fd3576e5ebae894a27f069ffa8a5",
+          "fetched_at": "2026-12-19T10:27:30+00:00",
           "status_code": 200,
           "relevance_score": 6,
           "relevance_reason": "Matched GEO keywords: AEO, AI search, GEO",
@@ -524,8 +506,8 @@
           "headline": "AI Search",
           "summary": "Stay up to date on generative AI developments in search marketing. Explore our news and guides to learn more.",
           "signal_hash": "94c39ba0e959b2040592dfeaa6dd8e54d7581dc772ba48cf6097f0777ad6668b",
-          "text_hash": "54333591b325b3350a1c3201c3c4b32baf048d6cd286c2e6e1d6c58275722a52",
-          "fetched_at": "2026-12-18T10:56:05+00:00",
+          "text_hash": "30392b64decfe34c84e7ca3bf161722da8cff5c1f23245fab0b4e98443719277",
+          "fetched_at": "2026-12-19T10:27:31+00:00",
           "status_code": 200,
           "relevance_score": 2,
           "relevance_reason": "Matched GEO keywords: AI search",
@@ -613,7 +595,7 @@
       "name": "BrightEdge",
       "category": "enterprise-seo-platform",
       "homepage": "https://www.brightedge.com/blog",
-      "checked_at": "2026-12-18T10:56:13+00:00",
+      "checked_at": "2026-12-19T10:27:35+00:00",
       "seed_urls": [
         "https://www.brightedge.com/blog"
       ],
@@ -627,8 +609,8 @@
           "headline": "BrightEdge SEO, AEO, and AI Search Blog",
           "summary": "BrightEdge research, SEO analysis, and AI search insights for enterprise marketing teams. Updated weekly with data from the BrightEdge DataCube.",
           "signal_hash": "d94859d28b1e879f96e31a251ef14643ccdd7418849d0f19f23eaa0a10f66dba",
-          "text_hash": "401307e718d245ce4a98a97854758aca44fed8c11ab9589909daff90fc23a62a",
-          "fetched_at": "2026-12-18T10:56:13+00:00",
+          "text_hash": "88f3463326a4d70b29537ef6a6d7f9ad20e92a8b85cd23eded5240ff4b92576a",
+          "fetched_at": "2026-12-19T10:27:34+00:00",
           "status_code": 200,
           "relevance_score": 4,
           "relevance_reason": "Matched GEO keywords: AEO, AI search",
@@ -647,8 +629,8 @@
           "headline": "AI Bot Traffic: See How AI Agents Use Your Website.",
           "summary": "AI Agent Insights shows which AI bots and agents visit your site, which pages they request and where they fail, so you can grow visibility in AI search.",
           "signal_hash": "aa81c4165aa5f588ed41180e51f956ddc4652814dba0a52f7348a0d52f44700d",
-          "text_hash": "91de56856fe0af01d90a6dd1828216036a56f5cfd0f299d6afd32e74b51ff2fa",
-          "fetched_at": "2026-12-18T10:56:13+00:00",
+          "text_hash": "fa4d5e23423a56d221a51c08f26568f91a3064d31e994dbe638d90585827bc3c",
+          "fetched_at": "2026-12-19T10:27:35+00:00",
           "status_code": 200,
           "relevance_score": 2,
           "relevance_reason": "Matched GEO keywords: AI search",
@@ -666,8 +648,8 @@
           "headline": "Turn AI Search Into a Measurable Growth Channel",
           "summary": "Your buyers ask questions to ChatGPT, Google AI Overviews and other AI platforms and act on the answers, often without ever visiting your website. Those AI platforms decide whether you are mentioned, cited as a source and if you are described favorably or not. AI Catalyst tracks your brand across ChatGPT, Google AI Overviews, Google AI Mode, Gemini, Perplexity, Claude and Microsoft Copilot.AI Catalyst is BrightEdge's intelligence layer for AI search. It turns those answers into measurable, competitive growth channels, tracking your presence across every major AI platform, benchmarking it against your competitors and converting any gaps into recommendations your team can act on.How to Track Brand Mentions in AI SearchTrack brand mentions in AI search by running a fixed set of buyer prompts on each AI engine every week. Record whether each answer names your brand, cites your pages and how it describes you, then compare your share with competitors and report it beside Google rankings. AI Catalyst automates this across every major AI engine.",
           "signal_hash": "c34e57982214398420f1ba08500e16bf1535894293bd9c318413f032a3716a96",
-          "text_hash": "5be1207d7f29e7f9dae312145127ae4ab5435f978a1dbfb1bc9ab9006d13aad8",
-          "fetched_at": "2026-12-18T10:56:13+00:00",
+          "text_hash": "7f145c93f3d6c160b568b3ea58d737d873572f4496255d8dc049562b9997f18e",
+          "fetched_at": "2026-12-19T10:27:35+00:00",
           "status_code": 200,
           "relevance_score": 12,
           "relevance_reason": "Matched GEO keywords: AI Mode, AI Overview, AI Overviews, AI search, Google AI, Perplexity",
@@ -691,7 +673,7 @@
           "summary": "AI platforms like ChatGPT and AI Overviews are shaping brand preferences before customers ever reach your site. AI Hyper Cube turns that into competitive intelligence, making your brand's position visible, actionable and measurable: how you compare to competitors, and which of your pages already earn AI trust.",
           "signal_hash": "064ec8e7f14cc98089f8d4eeaf05c097b2910b5179f9ec0ba4bcd3bc49ccc9ac",
           "text_hash": "e7c16ddd82cc8ac94226fedfbdb718b7ac7ceee0ab31e89642f4e8bb6e09fc6a",
-          "fetched_at": "2026-12-18T10:56:13+00:00",
+          "fetched_at": "2026-12-19T10:27:35+00:00",
           "status_code": 200,
           "relevance_score": 6,
           "relevance_reason": "Matched GEO keywords: AI Overview, AI Overviews, AI search",
@@ -712,7 +694,7 @@
           "summary": "Google Search Console (GSC) is the most precise research database for Search, showing you the exact words people type into Google to find you. That data comes straight from the search engine that handles close to 90 percent of the world's search queries and every impression and click is triggered by a live user, not based on a synthetic model or panel data.BrightEdge GSC Reporting takes that same data, makes it much easier to explore than with Google's native UI, and adds several insights to make that data actionable. Specifically, it removes the limit Google's interface puts on how many keywords and pages you can see. It keeps a longer look back than Google's own dashboard allows and saves your filters, so you are not rebuilding them every time you open a report. BrightEdge GSC Reporting also connects the dots for you: why clicks dropped even as visibility climbed, which specific keywords and pages are behind any swing and where an AI Overview is quietly taking the click before someone reaches your page. And the best part is that all you need to do is connect Google GSC to your BrightEdge account which takes less than 1 minute.",
           "signal_hash": "5f8e992b51de9b879f7f30b1491c29cab801f705af97a31b0770fb129e985792",
           "text_hash": "f3cb47c9396db9ba0ff1ab3f48196865d8dfcc9351a0afe7e15053d4a5b1442b",
-          "fetched_at": "2026-12-18T10:56:13+00:00",
+          "fetched_at": "2026-12-19T10:27:35+00:00",
           "status_code": 200,
           "relevance_score": 2,
           "relevance_reason": "Matched GEO keywords: AI Overview",
@@ -797,7 +779,7 @@
       "name": "Authoritas",
       "category": "seo-platform",
       "homepage": "https://www.authoritas.com/blog",
-      "checked_at": "2026-12-18T10:56:14+00:00",
+      "checked_at": "2026-12-19T10:27:35+00:00",
       "seed_urls": [
         "https://www.authoritas.com/blog"
       ],
@@ -812,7 +794,7 @@
           "summary": "Compare 100+ AI search engine optimisation tools with Authoritas. Get detailed feature comparisons, pricing analysis, and performance insights for AI trackers, SEO tools, and competitor analysis platforms.",
           "signal_hash": "195d132495328934897327ccca7f637184a7dc48e80758ce797527eeb51407ba",
           "text_hash": "99bf4994bbbe3c553a19e2526406653254615808190d24926e0b383cb3788342",
-          "fetched_at": "2026-12-18T10:56:14+00:00",
+          "fetched_at": "2026-12-19T10:27:35+00:00",
           "status_code": 200,
           "relevance_score": 2,
           "relevance_reason": "Matched GEO keywords: AI search",
@@ -901,7 +883,7 @@
       "name": "seoClarity",
       "category": "enterprise-seo-platform",
       "homepage": "https://www.seoclarity.net/blog",
-      "checked_at": "2026-12-18T10:56:16+00:00",
+      "checked_at": "2026-12-19T10:27:37+00:00",
       "seed_urls": [
         "https://www.seoclarity.net/blog"
       ],
@@ -915,8 +897,8 @@
           "headline": "AI Search Learning Center",
           "summary": "Discover some of the most effective SEO strategies that enterprise companies must prioritize. Manage the challenges and gain the insights for solutions to boost your overall search visibility.",
           "signal_hash": "e3c0edeb0859534ee069aa35b1d65e32ec7eb3e62fe557fa53d2f898ed18a1cd",
-          "text_hash": "1151df3eeb500ec9db8f532443ef0f9c9c473b836511f3aa1abf15b4fe8c6952",
-          "fetched_at": "2026-12-18T10:56:14+00:00",
+          "text_hash": "715ab2b2bd5c976a079ac66bec2a1f31d52f8c38cfc46ccf4ac959e2c90c0ec2",
+          "fetched_at": "2026-12-19T10:27:36+00:00",
           "status_code": 200,
           "relevance_score": 4,
           "relevance_reason": "Matched GEO keywords: AI search, search visibility",
@@ -935,8 +917,8 @@
           "headline": "Track & Analyze Your Brand\u2019s Visibility and Citations in AI Search",
           "summary": "Visibility data only matters if you can act on it. seoClarity helps you track and improve your brand\u2019s mentions across AI search engines and LLMs.",
           "signal_hash": "2434cf68dcd3be9eb605f32610ebab6311602f96573d816c648b9c2e9b751bc8",
-          "text_hash": "bd3af5865863c8ebeefaa6855641ac4b13ab3a1e91fb7e1509acada3c6d0031a",
-          "fetched_at": "2026-12-18T10:56:15+00:00",
+          "text_hash": "0dd8b1b32a3594c1e84123229a4eb498e26df212fe8483622b82aee034d0f678",
+          "fetched_at": "2026-12-19T10:27:36+00:00",
           "status_code": 200,
           "relevance_score": 8,
           "relevance_reason": "Matched GEO keywords: AI search, citation, citations, search visibility",
@@ -1027,7 +1009,7 @@
       "name": "Profound",
       "category": "geo-platform",
       "homepage": "https://www.profound.so/",
-      "checked_at": "2026-12-18T10:56:16+00:00",
+      "checked_at": "2026-12-19T10:27:37+00:00",
       "seed_urls": [
         "https://www.profound.so/",
         "https://www.profound.so/blog"
@@ -1050,7 +1032,7 @@
       "name": "Scrunch AI",
       "category": "geo-platform",
       "homepage": "https://www.scrunchai.com/",
-      "checked_at": "2026-12-18T10:56:22+00:00",
+      "checked_at": "2026-12-19T10:27:44+00:00",
       "seed_urls": [
         "https://www.scrunchai.com/",
         "https://www.scrunchai.com/blog"
@@ -1066,7 +1048,7 @@
           "summary": "Monitor brand presence in AI search, analyze and optimize your website, and deliver content directly to AI agents with Scrunch.",
           "signal_hash": "d29e957238594b956bacac1999ad5ff1916ba7c632d96009477221f79a549366",
           "text_hash": "b5947653ccb1dffe42432da8f9ac388cec31f79c494dff535351a1e85cb588d8",
-          "fetched_at": "2026-12-18T10:56:17+00:00",
+          "fetched_at": "2026-12-19T10:27:38+00:00",
           "status_code": 200,
           "relevance_score": 4,
           "relevance_reason": "Matched GEO keywords: AI search, search visibility",
@@ -1086,7 +1068,7 @@
           "summary": "Stay up to date on AI search news, trends, tips, and takes to improve brand performance.",
           "signal_hash": "8ba337d13846927c4661023e7ab48fdcd6b285220769e14e760c60e13bc54ad1",
           "text_hash": "96b49391f1a37cca1a28bdf75038c76b60769fe4c191aa4f7eaf07d524bb0945",
-          "fetched_at": "2026-12-18T10:56:17+00:00",
+          "fetched_at": "2026-12-19T10:27:38+00:00",
           "status_code": 200,
           "relevance_score": 2,
           "relevance_reason": "Matched GEO keywords: AI search",
@@ -1105,7 +1087,7 @@
           "summary": "Compare the top ai search & answer engine tools: Scrunch, Adobe LLM Optimizer, AirOps, AthenaHQ, Bluefish & more. Side-by-side comparisons, pricing, and reviews to find the right tool.",
           "signal_hash": "adc1e4193e0d3d060638a30f6f4d15edcfc7f65da18ed37004cedd8abb57a317",
           "text_hash": "81fb8d42166417738dd64199b1956e27cdf8d1ae148e0624623c7dabb4f93dda",
-          "fetched_at": "2026-12-18T10:56:17+00:00",
+          "fetched_at": "2026-12-19T10:27:38+00:00",
           "status_code": 200,
           "relevance_score": 6,
           "relevance_reason": "Matched GEO keywords: AEO, AI search, answer engine",
@@ -1126,7 +1108,7 @@
           "summary": "Scrunch helps agencies deliver for clients with tools designed specifically for agency workflows and multi-brand management.",
           "signal_hash": "2c7e5ba5045d51b207aebe91f1d045bc9c4c785d817957f81f440068a4bf9d6a",
           "text_hash": "b77b45fb4d10725f110626592aebdcefdf687f2da99746c18d1b62a64c07c204",
-          "fetched_at": "2026-12-18T10:56:17+00:00",
+          "fetched_at": "2026-12-19T10:27:38+00:00",
           "status_code": 200,
           "relevance_score": 2,
           "relevance_reason": "Matched GEO keywords: AI search",
@@ -1145,7 +1127,7 @@
           "summary": "We analyzed millions of AI answers to see how AI picks sources. The takeaway? AI rations repeat links from every site, except yours on questions about you.",
           "signal_hash": "9cdb7acfb7f5c388c1d31cac50119496627316fcdea3dfa7bd00ca58b92b9cb1",
           "text_hash": "ae05158597aa9d7983e9175c3cb4e11e5bd93a872fdca0ffd17765fab9028454",
-          "fetched_at": "2026-12-18T10:56:22+00:00",
+          "fetched_at": "2026-12-19T10:27:44+00:00",
           "status_code": 200,
           "relevance_score": 2,
           "relevance_reason": "Matched GEO keywords: citation",
@@ -1164,7 +1146,7 @@
           "summary": "Resources for understanding how your brand appears inside of generative AI platforms like ChatGPT, Gemini, Perplexity, and more.",
           "signal_hash": "3599f7ae6449af944b1f63be1e14477e738c8da878878b38fbc7d6f450c7f93e",
           "text_hash": "cf0878a54c57a4bd2ddcf50e915eea575c867de89f9dea5be30f37acc04dc0b8",
-          "fetched_at": "2026-12-18T10:56:22+00:00",
+          "fetched_at": "2026-12-19T10:27:44+00:00",
           "status_code": 200,
           "relevance_score": 2,
           "relevance_reason": "Matched GEO keywords: Perplexity",
@@ -1248,7 +1230,7 @@
       "name": "Peec AI",
       "category": "geo-platform",
       "homepage": "https://www.peec.ai/",
-      "checked_at": "2026-12-18T10:56:25+00:00",
+      "checked_at": "2026-12-19T10:27:46+00:00",
       "seed_urls": [
         "https://www.peec.ai/",
         "https://www.peec.ai/blog"
@@ -1264,7 +1246,7 @@
           "summary": "Peec AI is an AI search platform that helps marketing teams understand and improve how their brands are discovered, represented, and recommended.",
           "signal_hash": "83e322b322c9d20623525c0e1f27b505b84993ef8dbb5cd98ba79dec8eacd943",
           "text_hash": "9744c25e4b6e598babb982507e0e3d45b18b8726c8044e6c637c93847e346d41",
-          "fetched_at": "2026-12-18T10:56:24+00:00",
+          "fetched_at": "2026-12-19T10:27:45+00:00",
           "status_code": 200,
           "relevance_score": 2,
           "relevance_reason": "Matched GEO keywords: AI search",
@@ -1282,8 +1264,8 @@
           "headline": "Blog",
           "summary": "Insights, interviews, and how-to guides on AI search analytics, Generative Engine Optimization (GEO), sources/citations, and adapting SEO strategies for AI-driven discovery.",
           "signal_hash": "26792dad5cb097dd64f172d10a63abfacc22b8d3865a7a10812c2aa04e727915",
-          "text_hash": "198b491a37d2c30a6afbe0f287cd5fa9b9706ac5eaafb8269ce2f87d7b282c8d",
-          "fetched_at": "2026-12-18T10:56:24+00:00",
+          "text_hash": "f0bfca3ab2ec3642b175f4d91a33398ffb92167a57dff372946352b6927feabd",
+          "fetched_at": "2026-12-19T10:27:45+00:00",
           "status_code": 200,
           "relevance_score": 10,
           "relevance_reason": "Matched GEO keywords: AI search, citation, citations, generative engine optimization, GEO",
@@ -1306,7 +1288,7 @@
           "summary": "Find AI search experts who can help you turn visibility insights into rankings, traffic, and revenue. The Peec AI Agency Directory features vetted agencies specializing in AEO and GEO services.",
           "signal_hash": "1b6cc8c23f5115dbcdfccfd9878f64e2770aaa5f2e91ac4a9b9e0eea5bd540fb",
           "text_hash": "c1bed7a50012306dfdcb91e7aa156325daaffd64cfb5cb5a56612495718b1304",
-          "fetched_at": "2026-12-18T10:56:24+00:00",
+          "fetched_at": "2026-12-19T10:27:45+00:00",
           "status_code": 200,
           "relevance_score": 6,
           "relevance_reason": "Matched GEO keywords: AEO, AI search, GEO",
@@ -1327,7 +1309,7 @@
           "summary": "Six Peec Agent skills for AI search: find content gaps, optimize and fact-check pages, diagnose visibility drops, and draft content, with worked examples.",
           "signal_hash": "047291d74a38974b129d3144858497248bf820e93eabaf3cdaf7a64393f5b151",
           "text_hash": "9032321524a7204c602ff9e8e2a0523b52cf2e07d6ceac79c1a5a68f3533ce83",
-          "fetched_at": "2026-12-18T10:56:24+00:00",
+          "fetched_at": "2026-12-19T10:27:45+00:00",
           "status_code": 200,
           "relevance_score": 2,
           "relevance_reason": "Matched GEO keywords: AI search",
@@ -1345,8 +1327,8 @@
           "headline": "Join us at Peec AI to build the marketing engine for AI search.",
           "summary": "Join Peec AI in Berlin or NYC and build the marketing engine for AI search. See open roles in engineering, sales, customer success and more.",
           "signal_hash": "d11d69366d875d96d43d272de4834c7afbdef8554527ed330fd5713a73875b1b",
-          "text_hash": "54da6c81ccff82c0cf36b48d98e4848e25d3836fd57e3d50a013bc5f8cddb224",
-          "fetched_at": "2026-12-18T10:56:24+00:00",
+          "text_hash": "de371de5ec0b2a46230591749eaf502828b3a4b7859ac2f7ed5491b86a8ea945",
+          "fetched_at": "2026-12-19T10:27:45+00:00",
           "status_code": 200,
           "relevance_score": 2,
           "relevance_reason": "Matched GEO keywords: AI search",
@@ -1365,7 +1347,7 @@
           "summary": "See how ambitious teams use Peec AI to understand and improve their visibility in AI search.",
           "signal_hash": "14bdf97da58c2b773b65151dad3272dd4ff31ee0fdcf81a49ef16e86091c1706",
           "text_hash": "9fb74ea4a335556720f0c289811fae46b7e13056f4a8320174a60402c336233f",
-          "fetched_at": "2026-12-18T10:56:25+00:00",
+          "fetched_at": "2026-12-19T10:27:46+00:00",
           "status_code": 200,
           "relevance_score": 2,
           "relevance_reason": "Matched GEO keywords: AI search",
@@ -1384,7 +1366,7 @@
           "summary": "Attio more than doubled weekly AI citations with Peec AI, using AI search data on prompts, sources and competitors to focus its CRM content.",
           "signal_hash": "0cf69ab6656a2393d80c6af53d66aad28b994f73b339580400e9a7473810791f",
           "text_hash": "cd09355c7aa2f1dc341d480cdf432003f13f4de661b7afd2b964ff6ed8fd67b9",
-          "fetched_at": "2026-12-18T10:56:25+00:00",
+          "fetched_at": "2026-12-19T10:27:46+00:00",
           "status_code": 200,
           "relevance_score": 6,
           "relevance_reason": "Matched GEO keywords: AI search, citation, citations",
@@ -1469,7 +1451,7 @@
       "name": "AthenaHQ",
       "category": "geo-platform",
       "homepage": "https://www.athenahq.ai/",
-      "checked_at": "2026-12-18T10:56:26+00:00",
+      "checked_at": "2026-12-19T10:27:47+00:00",
       "seed_urls": [
         "https://www.athenahq.ai/",
         "https://www.athenahq.ai/blog"
@@ -1485,7 +1467,7 @@
           "summary": "AthenaHQ is a leading AEO & GEO platform trusted by commercial & enterprise businesses to become the answer AI gives and the brand AI trusts.",
           "signal_hash": "138609940846790eec0a773a4379281fb7ba0bb7f549def15a4b0480befce096",
           "text_hash": "01753d475618b0fb07807dc9ea6148a0652bf2fc62c57f00adbb16570633dd2e",
-          "fetched_at": "2026-12-18T10:56:26+00:00",
+          "fetched_at": "2026-12-19T10:27:46+00:00",
           "status_code": 200,
           "relevance_score": 6,
           "relevance_reason": "Matched GEO keywords: AEO, AI search, GEO",
@@ -1506,7 +1488,7 @@
           "summary": "AthenaHQ is a leading AEO & GEO platform trusted by commercial & enterprise businesses to become the answer AI gives and the brand AI trusts.",
           "signal_hash": "f7384c17188dc2be1f8e0f9246b616775613e37fb22501a8a95f65ad3ff72472",
           "text_hash": "2f7be5c23e57f3ee4ede2e5e9921be2001fe2d4b565f8bbb7dae76e134c7359b",
-          "fetched_at": "2026-12-18T10:56:26+00:00",
+          "fetched_at": "2026-12-19T10:27:46+00:00",
           "status_code": 200,
           "relevance_score": 6,
           "relevance_reason": "Matched GEO keywords: AEO, AI search, GEO",
@@ -1527,7 +1509,7 @@
           "summary": "AthenaHQ is a leading AEO & GEO platform trusted by commercial & enterprise businesses to become the answer AI gives and the brand AI trusts.",
           "signal_hash": "617824c18f9a1b8d16dbe9f721ec3ac75c9e2676d3ab279ca865bf272edc6ad6",
           "text_hash": "03fb318e96c7105892bb1a4b73154a0f8ee4039782e128bf792bd592d95a282d",
-          "fetched_at": "2026-12-18T10:56:26+00:00",
+          "fetched_at": "2026-12-19T10:27:46+00:00",
           "status_code": 200,
           "relevance_score": 6,
           "relevance_reason": "Matched GEO keywords: AEO, AI search, GEO",
@@ -1548,7 +1530,7 @@
           "summary": "AthenaHQ is a leading AEO & GEO platform trusted by commercial & enterprise businesses to become the answer AI gives and the brand AI trusts.",
           "signal_hash": "caa0e8c1461734a1be282c4e5acef22fd6c87902d8807b8c9b1195e08954f206",
           "text_hash": "55eccc3a538d377e43b84a0af2656a32b9a862aa1a75349fd798d0c0a98bbe25",
-          "fetched_at": "2026-12-18T10:56:26+00:00",
+          "fetched_at": "2026-12-19T10:27:47+00:00",
           "status_code": 200,
           "relevance_score": 6,
           "relevance_reason": "Matched GEO keywords: AEO, AI search, GEO",
@@ -1569,7 +1551,7 @@
           "summary": "Purpose-built AI search optimization for every industry. Explore how Athena delivers custom query libraries, compliance monitoring, and benchmarks tailored to your vertical.",
           "signal_hash": "fc8f5f9b4f17c6aa43e0c5b54981baaf19309d2621e60190b3e360e8546a6349",
           "text_hash": "9d91015bc3ed2ab11ea236c7020d87c8abe39fdae9345704dd41523a172615c8",
-          "fetched_at": "2026-12-18T10:56:26+00:00",
+          "fetched_at": "2026-12-19T10:27:47+00:00",
           "status_code": 200,
           "relevance_score": 2,
           "relevance_reason": "Matched GEO keywords: AI search",
@@ -1588,7 +1570,7 @@
           "summary": "The GEO and AEO platform for beauty brands. See how AI answers skincare, haircare, and makeup prompts, then optimize your brand visibility with Athena.",
           "signal_hash": "002dc2572ec32ec3dfa4b36d80dd36253278693b7fa165c3d9e92b4bf9aff0db",
           "text_hash": "928f0654c3464691a995faef74d7e6a7678d1c35a62b1388c4a66736b704f67e",
-          "fetched_at": "2026-12-18T10:56:26+00:00",
+          "fetched_at": "2026-12-19T10:27:47+00:00",
           "status_code": 200,
           "relevance_score": 4,
           "relevance_reason": "Matched GEO keywords: AEO, GEO",
@@ -1608,7 +1590,7 @@
           "summary": "Athena is the AEO and GEO platform built for CPG brands. Track your AI Search visibility across ChatGPT, Gemini, and Perplexity, then take action.",
           "signal_hash": "76acee887e317b3b0d980060ff2abc5cebcc80f3281f00445c8a3961fae23a5f",
           "text_hash": "49c9f1b4387943f48c8eda8fbcab52bf958bcfab7184dc532d7948ac351e2240",
-          "fetched_at": "2026-12-18T10:56:26+00:00",
+          "fetched_at": "2026-12-19T10:27:47+00:00",
           "status_code": 200,
           "relevance_score": 10,
           "relevance_reason": "Matched GEO keywords: AEO, AI search, GEO, Perplexity, search visibility",
